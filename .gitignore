@@ -1,0 +1,142 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model Files (Large - should be downloaded separately or stored in LFS)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Model Checkpoints and Training Outputs
+stage1_sft/models/checkpoints/
+stage2_grpo/models/
+backend/models/sft_alpaca_model/
+backend/models/grpo_alpaca_model/
+
+# Compiled Cache
+backend/unsloth_compiled_cache/
+
+# Training Logs and Results
+stage1_sft/logs/
+stage1_sft/results/
+stage2_grpo/logs/
+stage2_grpo/results/
+*.log
+logs/
+results/
+
+# Large Media Files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Large PDFs (optional - uncomment if you want to keep PDFs in git)
+# *.pdf
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*Zone.Identifier
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# PyTorch
+*.pth.tar
+checkpoint.pth.tar
+
+# TensorBoard
+events.out.tfevents.*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Data files (if you have datasets)
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.feather
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Testing
+.pytest_cache/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Rope
+.ropeproject
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
